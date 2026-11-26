@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gift Genie | Anshu</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #fff5fa;
+            color: #63445b;
+        }
+
+        /* Navigation */
+
+        nav {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 12px #f2dce8;
+        }
+
+        nav h2 {
+            color: #d65398;
+            font-size: 26px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #75445e;
+            margin-left: 22px;
+            font-weight: 600;
+        }
+
+        /* Main Section */
+
+        .hero {
+            min-height: 88vh;
+            background: linear-gradient(
+                135deg,
+                #ffe3ef,
+                #fff8fc,
+                #eee7ff
+            );
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .welcome {
+            display: inline-block;
+            background: white;
+            color: #d65398;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-size: 17px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Big Girl Emoji */
+
+        .girl {
+            font-size: 115px;
+            line-height: 1.4;
+            margin: 5px 0;
+        }
+
+        /* Gift Emojis */
+
+        .gifts {
+            font-size: 38px;
+            margin: 12px;
+            letter-spacing: 9px;
+        }
+
+        .hero h1 {
+            color: #c64d91;
+            font-size: 43px;
+            margin: 15px 0;
+        }
+
+        .hero h2 {
+            font-size: 23px;
+            color: #80566f;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin: 12px;
+        }
+
+        /* Student Details */
+
+        .student {
+            margin: 20px auto;
+            padding: 15px;
+            max-width: 350px;
+            background: white;
+            border-radius: 18px;
+            border: 2px solid #f8d5e7;
+            box-shadow: 0 5px 15px #e9cddd;
+        }
+
+        .student h3 {
+            color: #d65398;
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .student p {
+            margin: 5px;
+            font-weight: 500;
+        }
+
+        /* Button */
+
+        .btn {
+            display: inline-block;
+            background: #d65398;
+            color: white;
+            padding: 15px 38px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 15px;
+            box-shadow: 0 5px 15px #e7bfd5;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ad397b;
+            transform: translateY(-3px);
+        }
+
+        /* About Section */
+
+        .about {
+            text-align: center;
+            padding: 50px 20px;
+            background: white;
+        }
+
+        .about h2 {
+            color: #c64d91;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            background: #f7d9e9;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        /* Mobile Design */
+
+        @media(max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .girl {
+                font-size: 95px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .gifts {
+                font-size: 27px;
+                letter-spacing: 4px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <h2>🎀 Gift Genie</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="finder.html">Find a Gift</a>
+            <a href="#about">About</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Welcome Section -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="welcome">
+                ✨ Welcome to Gift Genie ✨
+            </div>
+
+            <div class="girl">
+                👩🏻‍🎓
+            </div>
+
+            <div class="gifts">
+                🎁 🧸 💝 🎀 🛍️
+            </div>
+
+            <h1>Find the Perfect Gift!</h1>
+
+            <h2>Make Every Moment Special 💗</h2>
+
+            <p>
+                Discover amazing gift ideas for your loved ones.
+                Choose gifts according to age, relationship,
+                occasion, interest and budget.
+            </p>
+
+
+            <!-- Student Information -->
+
+            <div class="student">
+
+                <h3>🌸 Created By 🌸</h3>
+
+                <p>👩🏻 Anshu</p>
+
+                <p>🎓 Roll No. 28240056</p>
+
+                <p>B.Tech Computer Science</p>
+
+            </div>
+
+
+            <!-- Find Gift Button -->
+
+            <a href="finder.html" class="btn">
+                Find My Gifts 🎁
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <h2>About Gift Genie 💝</h2>
+
+        <p>
+            Gift Genie is an AI-based gift recommendation
+            website that helps users find suitable gifts
+            according to their preferences, age, relationship,
+            occasion and budget.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>Made with ❤️ by Anshu</p>
+
+        <p>Roll No. 28240056</p>
+
+        <p>Gift Genie © 2026</p>
+
+    </footer>
+
+</body>
+
+</html>

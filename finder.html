@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Find a Gift | Gift Genie</title>
+
+    <link rel="stylesheet" href="static/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>🎁 Gift Genie</h2>
+
+            <div>
+                <a href="index.html">Home</a>
+                <a href="finder.html">Find a Gift</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="form-section">
+
+        <h1>Find Your Perfect Gift 💝</h1>
+
+        <p>Tell us about your special person!</p>
+
+        <form id="giftForm">
+
+            <label>Who are you buying a gift for?</label>
+
+            <select id="relation" required>
+                <option value="">Select Relation</option>
+                <option>Friend</option>
+                <option>Mother</option>
+                <option>Father</option>
+                <option>Brother</option>
+                <option>Sister</option>
+                <option>Partner</option>
+            </select>
+
+            <label>Age</label>
+
+            <input type="number" id="age"
+                min="1" max="100"
+                placeholder="Enter Age" required>
+
+            <label>Occasion</label>
+
+            <select id="occasion" required>
+                <option value="">Select Occasion</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Wedding</option>
+                <option>Friendship</option>
+                <option>Just Because</option>
+            </select>
+
+            <label>Budget</label>
+
+            <select id="budget" required>
+                <option value="">Select Budget</option>
+                <option value="500">Below ₹500</option>
+                <option value="1000">₹500 - ₹1000</option>
+                <option value="2000">₹1000 - ₹2000</option>
+                <option value="5000">₹2000 - ₹5000</option>
+                <option value="10000">Above ₹5000</option>
+            </select>
+
+            <label>Interest</label>
+
+            <select id="interest" required>
+                <option value="">Select Interest</option>
+                <option>Fashion</option>
+                <option>Technology</option>
+                <option>Books</option>
+                <option>Beauty</option>
+                <option>Sports</option>
+                <option>Art and Craft</option>
+                <option>Music</option>
+                <option>Travel</option>
+            </select>
+
+            <button type="submit" class="btn">
+                Find My Gifts 🎁
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>Made with ❤️ by Anshu | 28240056</p>
+        <p>Gift Genie © 2026</p>
+    </footer>
+
+    <script src="static/script.js"></script>
+
+</body>
+</html>
